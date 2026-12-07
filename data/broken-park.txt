@@ -1,0 +1,8 @@
+[A2 PARK v2]
+[STAFF]
+7101|Nina Rossi|31|Coaster Operator
+[VENUES]
+C402|COASTER|Broken Coaster|not-a-number|0|7101
+P402|PERFORMANCE|Broken Show|10|2|7101
+[QUEUE:P402]
+9999
